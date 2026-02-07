@@ -1,4 +1,4 @@
 RunRunPlayer
-underwater.json
 *.app
 .DS_Store
+/underwater.json
